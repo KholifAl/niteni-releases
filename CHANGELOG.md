@@ -5,6 +5,18 @@ All notable changes to **Niteni** will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.8.1] - 2026-12-30
+
+### Added
+- **In-App Update Checker:**
+  - Added **Check for Updates** in Settings powered by `GitHubReleaseChecker` against the public `niteni-releases` repository.
+  - Displays current app version (`BuildConfig.VERSION_NAME`), detects newer releases with direct APK/release links, shows up-to-date status, and handles network/rate-limit errors gracefully.
+  - Added unit tests in `GitHubReleaseCheckerTest`.
+
+### Changed
+- Enabled `BuildConfig` generation for accurate runtime version reporting.
+- Bumped version to `0.8.1` (`versionCode 2`).
+
 ## [0.8.0] - 2026-12-30
 
 Initial public pre-1.0 release of **Niteni** distributed as a signed, R8-obfuscated Android APK.
