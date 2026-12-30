@@ -1,0 +1,7 @@
+dist/
+*.apk
+*.aab
+*.jks
+*.keystore
+.DS_Store
+Thumbs.db
