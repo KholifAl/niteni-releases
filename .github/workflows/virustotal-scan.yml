@@ -200,3 +200,66 @@ jobs:
           gh release edit "$TAG" \
             --repo "${{ github.repository }}" \
             --notes-file release_body.md
+
+      - name: Checkout repository to update README badge
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          token: ${{ github.token }}
+
+      - name: Update VirusTotal badge in README.md
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPORT_URL: ${{ steps.vt.outputs.report_url }}
+          BADGE_COLOR: ${{ steps.vt.outputs.badge_color }}
+          BADGE_LABEL: ${{ steps.vt.outputs.badge_label }}
+          TAG: ${{ steps.release.outputs.tag }}
+        run: |
+          if [ ! -f README.md ]; then
+            exit 0
+          fi
+
+          LATEST_TAG="$(gh release view --repo "${{ github.repository }}" --json tagName --jq '.tagName' || echo "$TAG")"
+          if [ "$TAG" != "$LATEST_TAG" ]; then
+            echo "Skipping README badge update because $TAG is not the latest release ($LATEST_TAG)."
+            exit 0
+          fi
+
+          python3 - <<'PY'
+          import os, re
+          from pathlib import Path
+
+          path = Path("README.md")
+          text = path.read_text(encoding="utf-8")
+          report_url = os.environ["REPORT_URL"]
+          badge_color = os.environ["BADGE_COLOR"]
+          badge_label = os.environ["BADGE_LABEL"]
+
+          replacement = (
+              "<!-- vt-badge-start -->\n"
+              f'  <a href="{report_url}">\n'
+              f'    <img src="https://img.shields.io/badge/VirusTotal-{badge_label}-{badge_color}?style=flat-square&logo=virustotal&logoColor=white" alt="VirusTotal Scan" />\n'
+              "  </a>\n"
+              "  <!-- vt-badge-end -->"
+          )
+
+          new_text, count = re.subn(
+              r"<!-- vt-badge-start -->.*?<!-- vt-badge-end -->",
+              replacement,
+              text,
+              flags=re.DOTALL,
+          )
+          if count == 0:
+              print("vt-badge markers not found in README.md")
+          else:
+              path.write_text(new_text, encoding="utf-8")
+              print("Updated VirusTotal badge in README.md")
+          PY
+
+          if ! git diff --quiet README.md; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add README.md
+            git commit -m "chore(readme): update VirusTotal badge for ${TAG} [skip ci]"
+            git push origin main
+          fi
