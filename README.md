@@ -15,8 +15,8 @@
   <img src="https://img.shields.io/badge/platform-Android%208.0%2B-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android 8.0+" />
   <img src="https://img.shields.io/badge/license-Proprietary-4A4A4A?style=flat-square" alt="Proprietary License" />
   <!-- vt-badge-start -->
-  <a href="https://github.com/KholifAl/niteni-releases/releases/latest">
-    <img src="https://img.shields.io/badge/VirusTotal-Scanned-394EFF?style=flat-square&logo=virustotal&logoColor=white" alt="VirusTotal Scan" />
+  <a href="https://www.virustotal.com/gui/file/25ca8e04e8d9fcffd27431b03dcbf122661d7e02c37a7acb601cf78b786b9791">
+    <img src="https://img.shields.io/badge/VirusTotal-0%2F67%20Clean-brightgreen?style=flat-square&logo=virustotal&logoColor=white" alt="VirusTotal Scan" />
   </a>
   <!-- vt-badge-end -->
 </p>
