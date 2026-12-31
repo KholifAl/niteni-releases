@@ -12,11 +12,11 @@
 - **Kategori Kustom** — Tambah/edit warna, ikon, dan aturan masuk budget untuk setiap kategori.
 - **Ekspor PDF & Excel (`.xlsx`)** — Simpan atau bagikan laporan keuangan harian dan bulanan.
 - **Backup Google Drive (Opsional)** — Tersimpan privat di `appDataFolder` akun Google kamu.
-- **Mode Privasi & Update Checker** — Sembunyikan nominal Rupiah dengan satu ketukan, kustomisasi profil & tampilan beranda, dan cek pembaruan aplikasi langsung dari Pengaturan.
+- **Mode Privasi & Update Otomatis** — Sembunyikan nominal Rupiah dengan satu ketukan, kustomisasi profil & tampilan beranda, serta cek/unduh/install pembaruan langsung dari dalam aplikasi.
 
 ## Cara Install Singkat
 
-1. Buka halaman [Releases](https://github.com/kholifal/niteni-releases/releases) lalu unduh `Niteni-v0.8.1.apk`.
+1. Buka halaman [Releases](https://github.com/kholifal/niteni-releases/releases) lalu unduh `Niteni-v0.8.2.apk`.
 2. Pastikan perangkat menggunakan **Android 8.0 (API 26) atau lebih baru**.
 3. Izinkan **Install dari sumber tidak dikenal** jika diminta oleh Android, lalu buka file APK untuk memasang aplikasi.
 

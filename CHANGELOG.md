@@ -5,6 +5,31 @@ All notable changes to **Niteni** will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.8.2] - 2026-12-31
+
+### Added
+- **Direct In-App Update Download & Install:**
+  - Users can now download and install new APK releases directly inside the app via a single **Update Sekarang** action — no browser redirect required.
+  - Added download progress indicator, cancel support, APK header/size integrity checks, local cache reuse, and guided Android install permission prompt (*Install unknown apps*) via `FileProvider`.
+- **Daily Auto-Update Check (Dashboard Only):**
+  - Automatically checks for updates once every 24 hours when opening the Dashboard to keep data usage minimal.
+  - Strictly skipped during the Onboarding flow; silent when up to date or offline (failed checks are retried on the next launch).
+
+### Changed
+- **Resilient Update Checker:**
+  - Switched primary version lookup to a lightweight GitHub web redirect (`releases/latest`) to avoid API rate limits and intermittent failures on mobile networks, with automatic retry and API/`expanded_assets` fallback.
+  - Increased connection/read timeouts and disabled HTTP caching for more reliable checks.
+- **Cleaner User-Facing Update & Backup Messages:**
+  - Simplified the update dialog and removed `(rilis GitHub: v*)` and **Buka GitHub** clutter when already up to date.
+  - Replaced technical Google Drive authorization error messages with user-friendly descriptions.
+
+### Removed
+- Removed the **Cek Package & SHA-1 APK** diagnostic button, OAuth configuration card, and Google Cloud setup instructions from the Backup & Restore screen so internal details are not exposed to end users.
+
+### Security & Packaging
+- Added `REQUEST_INSTALL_PACKAGES` permission and `FileProvider` `updates/` cache path for in-app APK installation.
+- Restricted in-app update downloads and HTTP redirects strictly to HTTPS GitHub and `*.githubusercontent.com` hosts.
+
 ## [0.8.1] - 2026-12-30
 
 ### Added

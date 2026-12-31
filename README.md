@@ -10,7 +10,7 @@
 
 <p align="center">
   <a href="https://github.com/kholifal/niteni-releases/releases/latest">
-    <img src="https://img.shields.io/badge/release-v0.8.1-7A1E3A?style=flat-square" alt="Latest Release v0.8.1" />
+    <img src="https://img.shields.io/badge/release-v0.8.2-7A1E3A?style=flat-square" alt="Latest Release v0.8.2" />
   </a>
   <img src="https://img.shields.io/badge/platform-Android%208.0%2B-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android 8.0+" />
   <img src="https://img.shields.io/badge/license-Proprietary-4A4A4A?style=flat-square" alt="Proprietary License" />
@@ -36,12 +36,12 @@
 - **Custom Categories** — Create, edit, and organize income and expense categories with custom colors, Material icons, and default budget-inclusion rules.
 - **PDF & Excel (`.xlsx`) Report Export** — Generate daily or monthly financial reports and save them locally or share them directly.
 - **Google Drive Cloud Backup & Restore** — Optional backup stored privately in your own Google Drive `appDataFolder` (schema v4, covering transactions, categories, and full budgeting data).
-- **Privacy Mode & Personalization** — Mask Rupiah amounts with one tap, customize your profile name and photo, toggle home widgets, check for updates directly from Settings, and safely reset all local data with confirmation.
+- **Privacy Mode, Updates & Personalization** — Mask Rupiah amounts with one tap, customize your profile name and photo, toggle home widgets, check/download/install updates directly in-app (with automatic daily check), and safely reset all local data with confirmation.
 
 ## Download & Installation
 
 1. Go to the [GitHub Releases](https://github.com/kholifal/niteni-releases/releases) page.
-2. Download `Niteni-v0.8.1.apk` (and optionally `SHA256SUMS.txt` to verify integrity).
+2. Download `Niteni-v0.8.2.apk` (and optionally `SHA256SUMS.txt` to verify integrity).
 3. On your Android device (**Android 8.0 / API 26 or newer**), allow **Install from unknown sources** for your browser or file manager when prompted.
 4. Open the downloaded APK to install Niteni.
 
@@ -54,7 +54,7 @@ sha256sum -c SHA256SUMS.txt
 
 **Windows (PowerShell):**
 ```powershell
-Get-FileHash .\Niteni-v0.8.1.apk -Algorithm SHA256
+Get-FileHash .\Niteni-v0.8.2.apk -Algorithm SHA256
 ```
 
 Compare the output hash with the value listed in `SHA256SUMS.txt` from the same release.
