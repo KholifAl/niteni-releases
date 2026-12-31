@@ -30,13 +30,13 @@
 
 ## Key Features
 
-- **Daily & Monthly Dashboard** — Switch seamlessly between daily and monthly views with an interactive weekly calendar strip, activity dots, summary bento cards, and a daily budget overview.
-- **Smart Cycle-Based Budgeting (`Perencanaan`)** — Set a custom payday anchor day (1–31), choose between **Static** and **Dynamic** daily allowance modes, and manage your budget with 50%–80% living-pool guardrails, weekly envelopes, recurring fixed costs, planned shopping with multi-month recommendations, and over-allocation resolution.
-- **Analytics & Mutations** — Explore income and expense breakdowns with an interactive donut chart, category drill-down, and instant search across title, note, category, and amount (including word-prefix filtering).
+- **Daily & Monthly Dashboard** - Switch seamlessly between daily and monthly views with an interactive weekly calendar strip, activity dots, summary bento cards, and a daily budget overview.
+- **Smart Cycle-Based Budgeting (`Perencanaan`)** - Set a custom payday anchor day (1–31), choose between **Static** and **Dynamic** daily allowance modes, and manage your budget with 50%–80% living-pool guardrails, weekly envelopes, recurring fixed costs, planned shopping with multi-month recommendations, and over-allocation resolution.
+- **Analytics & Mutations** - Explore income and expense breakdowns with an interactive donut chart, category drill-down, and instant search across title, note, category, and amount (including word-prefix filtering).
 - **Custom Categories** — Create, edit, and organize income and expense categories with custom colors, Material icons, and default budget-inclusion rules.
-- **PDF & Excel (`.xlsx`) Report Export** — Generate daily or monthly financial reports and save them locally or share them directly.
-- **Google Drive Cloud Backup & Restore** — Optional backup stored privately in your own Google Drive `appDataFolder` (schema v4, covering transactions, categories, and full budgeting data).
-- **Privacy Mode, Updates & Personalization** — Mask Rupiah amounts with one tap, customize your profile name and photo, toggle home widgets, check/download/install updates directly in-app (with automatic daily check), and safely reset all local data with confirmation.
+- **PDF & Excel (`.xlsx`) Report Export** - Generate daily or monthly financial reports and save them locally or share them directly.
+- **Google Drive Cloud Backup & Restore** - Optional backup stored privately in your own Google Drive `appDataFolder` (schema v4, covering transactions, categories, and full budgeting data).
+- **Privacy Mode, Updates & Personalization** - Mask Rupiah amounts with one tap, customize your profile name and photo, toggle home widgets, check/download/install updates directly in-app (with automatic daily check), and safely reset all local data with confirmation.
 
 ## Download & Installation
 
