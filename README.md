@@ -10,7 +10,7 @@
 
 <p align="center">
   <a href="https://github.com/kholifal/niteni-releases/releases/latest">
-    <img src="https://img.shields.io/badge/release-v0.8.2-7A1E3A?style=flat-square" alt="Latest Release v0.8.2" />
+    <img src="https://img.shields.io/badge/release-v0.9.0-7A1E3A?style=flat-square" alt="Latest Release v0.9.0" />
   </a>
   <img src="https://img.shields.io/badge/platform-Android%208.0%2B-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android 8.0+" />
   <img src="https://img.shields.io/badge/license-Proprietary-4A4A4A?style=flat-square" alt="Proprietary License" />
@@ -36,6 +36,7 @@
 ## Key Features
 
 - **Daily & Monthly Dashboard** - Switch seamlessly between daily and monthly views with an interactive weekly calendar strip, activity dots, summary bento cards, and a daily budget overview.
+- **Wallets & Transfers (`Wallet`)** - Track total money, monthly carryover, and cash flow across 18 preset wallets (banks, e-wallets, cash, savings) plus custom wallets, with wallet-to-wallet transfers, optional admin fees, and accumulation charts (`6M / 12M / All`).
 - **Smart Cycle-Based Budgeting (`Perencanaan`)** - Set a custom payday anchor day (1–31), choose between **Static** and **Dynamic** daily allowance modes, and manage your budget with 50%–80% living-pool guardrails, weekly envelopes, recurring fixed costs, planned shopping with multi-month recommendations, and over-allocation resolution.
 - **Analytics & Mutations** - Explore income and expense breakdowns with an interactive donut chart, category drill-down, and instant search across title, note, category, and amount (including word-prefix filtering).
 - **Custom Categories** — Create, edit, and organize income and expense categories with custom colors, Material icons, and default budget-inclusion rules.
@@ -46,7 +47,7 @@
 ## Download & Installation
 
 1. Go to the [GitHub Releases](https://github.com/kholifal/niteni-releases/releases) page.
-2. Download `Niteni-v0.8.2.apk` (and optionally `SHA256SUMS.txt` to verify integrity).
+2. Download `Niteni-v0.9.0.apk` (and optionally `SHA256SUMS.txt` to verify integrity).
 3. On your Android device (**Android 8.0 / API 26 or newer**), allow **Install from unknown sources** for your browser or file manager when prompted.
 4. Open the downloaded APK to install Niteni.
 
@@ -59,7 +60,7 @@ sha256sum -c SHA256SUMS.txt
 
 **Windows (PowerShell):**
 ```powershell
-Get-FileHash .\Niteni-v0.8.2.apk -Algorithm SHA256
+Get-FileHash .\Niteni-v0.9.0.apk -Algorithm SHA256
 ```
 
 Compare the output hash with the value listed in `SHA256SUMS.txt` from the same release.

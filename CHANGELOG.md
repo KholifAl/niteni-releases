@@ -5,6 +5,43 @@ All notable changes to **Niteni** will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.9.0] - 2026-12-31
+
+Major pre-1.0 release introducing the **Wallet** system, a redesigned **multi-step Onboarding flow** (incorporating the internal `v0.8.3` onboarding milestone), and **Planning/balance accuracy improvements**.
+
+### Added
+- **Wallet Module (`Wallet` Tab):**
+  - New **Wallet** tab in the bottom navigation bar (`Home · Wallet · Planning · Analytics · Account`) displaying **Total Money**, **Last Month Carryover**, and **This Month Cash Flow**.
+  - 18 preset wallets with built-in logos (Tunai, BCA, BRI, Mandiri, BNI, BSI, SeaBank, Bank Jago, blu, CIMB Niaga, BTN, Permata, GoPay, OVO, DANA, ShopeePay, LinkAja, Tabungan) plus **Custom** wallet creation.
+  - **Wallet Detail** screen with opening balance breakdown, total inflow/outflow, net transfers, primary wallet selection, direct balance adjustment, and per-wallet transaction/transfer history.
+  - **Wallet-to-Wallet Transfers** with optional admin fee and live ending-balance simulation, without polluting income/expense records on Home, Planning, or Analytics.
+  - **Monthly Accumulation Chart & History** (`6M / 12M / All`) to track balance carryover across months.
+  - **App-wide Integration:** wallet selector in transaction forms (with **No Wallet** option), wallet labels on transaction rows, search indexing by wallet, **Wallet** column in PDF & Excel (`.xlsx`) exports, Google Drive backup/restore support (schema v5), and a compact **Total Wallet** summary card on the Home screen (Monthly mode).
+- **Redesigned Multi-Step Onboarding (from `v0.8.3` + `v0.9.0`):**
+  - Streamlined flow: **Name** (validated, 32-char max) → **Feature Intro** (3 short skippable slides) → **Remaining Balance** → **Select Wallets** (with type filter, custom wallet creation, and quick-fill balance) → **Categories** → **Ready**.
+  - Decoupled onboarding logic and state into pure Kotlin (`OnboardingEngine`, `OnboardingStore`) with automatic JSON draft persistence and backward compatibility for legacy step names.
+  - Added Home **Onboarding Reminder Banner** shown only when the user skips setup, launching directly into `COMPLETE_SETUP` mode.
+  - Added `NiteniOnboardingTest` and `NiteniWalletTest` unit test suites.
+
+### Changed
+- **Planning & Income Accuracy:**
+  - Planning no longer generates synthetic salary transactions; estimated monthly income is stored separately (`budget_cycles.plannedIncome` / `defaultPlannedIncome`) to keep Home clean and avoid double-counting in Wallet balances. Legacy synthetic `"Gaji Bulanan"` entries are migrated automatically on launch.
+  - Monthly planned income can now be edited directly from **Planning Settings**.
+  - Reversed the Planning progress bar to run from `100%` down to `0%` labeled **Sisa Saldo · X%**.
+  - Aligned cycle salary recording dates to the cycle's `anchorDay`.
+- **Transaction Form & Account Cleanup:**
+  - Renamed the income input label from **Untuk Apa** to **Judul**.
+  - Wallet selection on transactions and opening balance can be detached (**No Wallet**).
+  - Removed onboarding/opening-balance configuration controls from the Account screen; profile name validation reuses `OnboardingValidator.validateName`.
+
+### Fixed
+- **Daily Budget Guardrail (from `v0.8.3`):** Added `HomeDailyBudgetSummary.shouldShowDailyBudget` so the Home screen continues showing the **Atur Rencana Bulanan** prompt until Planning is explicitly completed, even after an opening balance is recorded.
+
+### Technical & Migrations
+- Migrated Room database schema **v4 → v5 → v6** (added `wallets` and `wallet_transfers` tables, `transactions.walletId`, and `budget_cycles.plannedIncome`).
+- Upgraded Google Drive backup schema to **v5** (backward-compatible with `v1–v4` backups).
+- Bumped version to `0.9.0` (`versionCode 5`).
+
 ## [0.8.2] - 2026-12-31
 
 ### Added

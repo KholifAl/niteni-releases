@@ -7,6 +7,7 @@
 ## Fitur Utama
 
 - **Dashboard Harian & Bulanan** — Ringkasan arus kas harian/bulanan, kalender mingguan interaktif, dan kartu sisa budget harian.
+- **Wallet & Transfer** — Pantau total uang, akumulasi saldo bulanan, dan arus kas di 18 wallet preset (bank, e-wallet, tunai, tabungan) maupun wallet custom, lengkap dengan transfer antar wallet & grafik akumulasi.
 - **Perencanaan Budget** — Atur tanggal gajian (1–31), mode jatah harian (**Tetap** / **Dinamis**), amplop mingguan, tagihan rutin, rencana belanja, dan pengingat batas aman.
 - **Analisis & Pencarian Cepat** — Grafik donut kategori interaktif dan pencarian transaksi berdasarkan judul, catatan, kategori, atau nominal.
 - **Kategori Kustom** — Tambah/edit warna, ikon, dan aturan masuk budget untuk setiap kategori.
@@ -16,7 +17,7 @@
 
 ## Cara Install Singkat
 
-1. Buka halaman [Releases](https://github.com/kholifal/niteni-releases/releases) lalu unduh `Niteni-v0.8.2.apk`.
+1. Buka halaman [Releases](https://github.com/kholifal/niteni-releases/releases) lalu unduh `Niteni-v0.9.0.apk`.
 2. Pastikan perangkat menggunakan **Android 8.0 (API 26) atau lebih baru**.
 3. Izinkan **Install dari sumber tidak dikenal** jika diminta oleh Android, lalu buka file APK untuk memasang aplikasi.
 
